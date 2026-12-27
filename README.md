@@ -1,16 +1,14 @@
-## Hi there 👋
+# Victor Gabriel dos Santos
 
-<!--
-**victorgds2000tm/victorgds2000tm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software, de Londrina, PR.
 
-Here are some ideas to get you started:
+## Interesses de estudo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Python
+- Inteligência Artificial
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/victor-gabriel-dos-santos-a8082829b/)
+- [X](https://x.com/victorsantostm)
